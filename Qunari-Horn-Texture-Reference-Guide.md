@@ -30,3 +30,13 @@ There are eight Horn Materials in game. The materials are defined by these codes
 
 There are 49 Horn Styles in game. The styles are defined by these codes:
 
+S		horn style 5, 6, 7, 8, 44, 45, 46, 47
+M		horn style 1, 2, 3, 4, 9, 10, 11, 12, 16, 17, 18, 19, 28, 29, 30, 31
+L		N/A
+
+XS		horn style 13, 14, 15
+XM		horn style 20, 21, 22, 23, 40, 41, 42, 43
+XL		horn style 24, 25, 26, 27, 32, 33, 34, 35, 36, 37, 38, 39
+
+40a		horn style 48
+41a		horn style 49
