@@ -10,7 +10,7 @@ There are two types of files in this folder: TextureAsset and BundleRefTableBlue
 
 a_HRN_QN is the prefix for all horn textures (excluding unique characters who may have their own textures in other locations). Each texture also has a unique suffix: BCLR is for diffuse images, NORM is for normal maps, and AMMS appears to be for specular maps. 
 
-The middle part of the name in this example - 03a_XS - relates to the Horn Style and Horn Material. Let's look at the notes below to figure out which Style and Material this texture is used for.
+The middle part of the name in this example - **03a_XS** - relates to the Horn Style and Horn Material. Let's look at the notes below to figure out which Style and Material this texture is used for.
 
 **HORN MATERIALS**
 
@@ -45,11 +45,11 @@ There are 49 Horn Styles in game. The styles are defined by these codes:
 
 Let's go back to our example horn texture name from earlier: **a_HRN_QN_03a_XS_BCLR**. By looking at the middle part of the texture name - 03a_XS - you can tell that this texture is for Horn Material 5, for Horn Styles 13/14/15.
 
-You can use this data to find the texture your Rook uses specifically. For example, if your Rook has Horn Style 12 and Horn Material 3, the textures you want to edit will be named "a_HRN_QN_02c_M_BCLR" (if you're editing the diffuse texture).
+You can use this data to find the texture your Rook uses specifically. For example, if your Rook has Horn Style 12 and Horn Material 3, the textures you want to edit will be named **a_HRN_QN_02c_M_BCLR** (if you're editing the diffuse texture).
 
 ### **IMPORTANT NOTES**
 
-Horn Styles 48 and 49 are the short broken horns at the end of the style list. Textures for these types are named slightly differently, where the code for their textures - 40a and 41a - appear after the prefix and before the Horn Material code. Some of them also use the word "mat" in their names.
+Horn Styles 48 and 49 are the short broken horns at the end of the style list. Textures for these styles are named slightly differently. Where most styles have a material code followed by a style code, Horns 48 and 49 have the style code followed by the material code. Some of them also use the word "mat" in their names.
 
 For example: **a_HRN_QN_40a_03d_mat_BCLR**
 
