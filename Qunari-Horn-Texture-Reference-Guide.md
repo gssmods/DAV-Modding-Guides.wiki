@@ -41,7 +41,7 @@ There are 49 Horn Styles in game. The styles are defined by these codes:
 * 40a : Horn style 48
 * 41a : Horn style 49
 
-# **HOW TO USE THIS INFORMATION**
+### **HOW TO USE THIS INFORMATION**
 
 Let's go back to our example horn texture name from earlier: **a_HRN_QN_03a_XS_BCLR**. By looking at the middle part of the texture name - 03a_XS - you can tell that this texture is for Horn Material 5, for Horn Styles 13/14/15.
 
