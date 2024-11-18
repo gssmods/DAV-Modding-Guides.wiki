@@ -43,7 +43,7 @@ There are 49 Horn Styles in game. The styles are defined by these codes:
 
 ### **HOW TO USE THIS INFORMATION**
 
-Let's go back to our example horn texture name from earlier: **a_HRN_QN_03a_XS_BCLR**. By looking at the middle part of the texture name - 03a_XS - you can tell that this texture is for Horn Material 5, for Horn Styles 13/14/15.
+Let's go back to our example horn texture name from earlier: **a_HRN_QN_03a_XS_BCLR**. By looking at the middle part of the texture name - **03a_XS** - you can tell that this texture is for Horn Material 5, for Horn Styles 13/14/15.
 
 You can use this data to find the texture your Rook uses specifically. For example, if your Rook has Horn Style 12 and Horn Material 3, the textures you want to edit will be named **a_HRN_QN_02c_M_BCLR** (if you're editing the diffuse texture).
 
